@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Learn HTML from beginner to expert with Jans Tech HTML Journey.">
+    <meta name="author" content="Mwolobi Javanson">
+
+    <title>Jans Tech | HTML Journey</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- SPLASH SCREEN -->
+    <div id="splashScreen" class="splash-screen">
+        <div class="splash-content">
+            <div class="splash-logo">J</div>
+            <p class="splash-small">WELCOME TO</p>
+            <h1>JANS TECH</h1>
+            <h2>HTML JOURNEY</h2>
+            <p>Learn. Practise. Build. Become an Expert.</p>
+            <div class="splash-loader"></div>
+            <small>Built by Mwolobi Javanson</small>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="top-header">
+        <div class="brand">
+            <div class="brand-logo">J</div>
+            <div>
+                <h2>Jans Tech</h2>
+                <small>HTML Journey</small>
+            </div>
+        </div>
+
+        <button class="hamburger" id="hamburger" aria-label="Open navigation menu"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <div class="app-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-heading">LEARNING MENU</div>
+
+            <nav class="navigation">
+                <button class="nav-link active" data-page="dashboard">
+                    <span>⌂</span> Dashboard
+                </button>
+
+                <button class="nav-link" data-page="lessons">
+                    <span>▤</span> All Lessons
+                </button>
+
+                <button class="nav-link" data-page="bookmarks">
+                    <span>☆</span> My Bookmarks
+                </button>
+
+                <button class="nav-link" data-page="notes">
+                    <span>✎</span> My Study Notes
+                </button>
+
+                <button class="nav-link" data-page="playground">
+                    <span>⌨</span> HTML Playground
+                </button>
+
+                <button class="nav-link" data-page="resources">
+                    <span>↗</span> Read More
+                </button>
+
+                <button class="nav-link" data-page="certificate">
+                    <span>♜</span> My Certificate
+                </button>
+
+                <button class="nav-link" data-page="about">
+                    <span>ⓘ</span> About Us
+                </button>
+
+                <button class="nav-link" data-page="contact">
+                    <span>☎</span> Contact
+                </button>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>Keep learning every day.</p>
+                <strong>Jans Tech</strong>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            <div id="pageContent"></div>
+
+            <footer class="footer">
+                <p>
+                    © <span id="currentYear"></span>
+                    <strong>Jans Tech – HTML Journey</strong>
+                </p>
+                <p>
+                    Developed by <strong>Mwolobi Javanson</strong>
+                    <span class="footer-divider">|</span>
+                    Support & Maintenance: <strong>Jans Tech</strong>
+                </p>
+            </footer>
+        </main>
+
+    </div>
+
+    <script src="js/lessons.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
